@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Web Server Project</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Segoe UI, sans-serif;
+            background:#0f172a;
+            color:white;
+        }
+
+        .hero{
+            min-height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            padding:20px;
+        }
+
+        h1{
+            font-size:4rem;
+            margin-bottom:15px;
+            color:#38bdf8;
+        }
+
+        .subtitle{
+            font-size:1.3rem;
+            color:#cbd5e1;
+            margin-bottom:40px;
+        }
+
+        .container{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            justify-content:center;
+            max-width:1000px;
+        }
+
+        .card{
+            background:#1e293b;
+            width:280px;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.3);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card h2{
+            color:#38bdf8;
+            margin-bottom:10px;
+        }
+
+        .card p{
+            color:#cbd5e1;
+            line-height:1.6;
+        }
+
+        .footer{
+            margin-top:50px;
+            color:#94a3b8;
+            font-size:0.9rem;
+        }
+
+        .badge{
+            display:inline-block;
+            background:#22c55e;
+            padding:8px 16px;
+            border-radius:20px;
+            margin-bottom:20px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="hero">
+
+    <div class="badge">
+        Docker Container Running Successfully
+    </div>
+
+    <h1>Docker Web Server</h1>
+
+    <p class="subtitle">
+        CodeAlpha DevOps Internship Project
+    </p>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Docker</h2>
+            <p>
+                Application containerized using Docker for consistent deployment.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Nginx</h2>
+            <p>
+                High-performance web server used to serve static content.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>DevOps</h2>
+            <p>
+                Demonstrates containerization, deployment, and infrastructure concepts.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Developed by Bharathi Raja | Docker + Nginx + HTML
+    </div>
+
+</div>
+
+</body>
+</html>
